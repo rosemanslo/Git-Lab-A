@@ -1,5 +1,6 @@
 body {
-    font-family: Arial, sans-serif;
+    font-family: Verdana, sans-serif; /* Fuente cambiada */
+    font-size: 18px; /* Tamaño de letra aumentado */
     background-color: #f4f4f4;
     margin: 0;
     padding: 0;
@@ -11,6 +12,28 @@ header {
     color: white;
     padding: 20px;
     text-align: center;
+    position: relative; /*para posicionar los logos */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px; /* Título más grande */
+}
+
+.logo {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 60px; /* tamaño de los logos */
+    height: auto;
+}
+
+.logo.izquierda {
+    left: 20px;
+}
+
+.logo.derecha {
+    right: 20px;
 }
 
 main {
@@ -44,4 +67,5 @@ footer {
     text-align: center;
     padding: 15px;
     margin-top: 40px;
+    font-size: 16px; /* Letras más grandes en footer */
 }
